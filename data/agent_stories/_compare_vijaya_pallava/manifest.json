@@ -1,0 +1,249 @@
+{
+  "total": 30,
+  "by_empire": {
+    "pallava-empire": 20,
+    "vijayanagara-empire": 10
+  },
+  "stories": [
+    {
+      "story_id": "pallava-betel-bundle-count",
+      "empire_id": "pallava-empire",
+      "title": "Bundles on the Capital Road",
+      "pages": 6,
+      "words": 4236,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/bundles-on-the-capital-road--pallava-betel-bundle-count.md"
+    },
+    {
+      "story_id": "pallava-cargo-for-java",
+      "empire_id": "pallava-empire",
+      "title": "Cargo for Java",
+      "pages": 6,
+      "words": 3829,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/cargo-for-java--pallava-cargo-for-java.md"
+    },
+    {
+      "story_id": "pallava-conch-before-dawn",
+      "empire_id": "pallava-empire",
+      "title": "Conch Before Dawn",
+      "pages": 6,
+      "words": 3746,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/conch-before-dawn--pallava-conch-before-dawn.md"
+    },
+    {
+      "story_id": "pallava-garnet-road-cambodia",
+      "empire_id": "pallava-empire",
+      "title": "Garnets for Cambodia",
+      "pages": 6,
+      "words": 4024,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/garnets-for-cambodia--pallava-garnet-road-cambodia.md"
+    },
+    {
+      "story_id": "pallava-pearls-mannar",
+      "empire_id": "pallava-empire",
+      "title": "Pearls of Mannar",
+      "pages": 6,
+      "words": 3922,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/pearls-of-mannar--pallava-pearls-mannar.md"
+    },
+    {
+      "story_id": "pallava-planks-and-coir",
+      "empire_id": "pallava-empire",
+      "title": "Planks and Coir",
+      "pages": 6,
+      "words": 3778,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/planks-and-coir--pallava-planks-and-coir.md"
+    },
+    {
+      "story_id": "pallava-coir-rope-contract",
+      "empire_id": "pallava-empire",
+      "title": "Rope Walk at Low Tide",
+      "pages": 6,
+      "words": 4152,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/rope-walk-at-low-tide--pallava-coir-rope-contract.md"
+    },
+    {
+      "story_id": "pallava-elephant-shade",
+      "empire_id": "pallava-empire",
+      "title": "Shade for the Forest Giant",
+      "pages": 6,
+      "words": 4051,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/shade-for-the-forest-giant--pallava-elephant-shade.md"
+    },
+    {
+      "story_id": "pallava-bronze-bell-crack",
+      "empire_id": "pallava-empire",
+      "title": "The Bell Mold's Secret",
+      "pages": 6,
+      "words": 3856,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-bell-mold-s-secret--pallava-bronze-bell-crack.md"
+    },
+    {
+      "story_id": "pallava-rice-measure-camp",
+      "empire_id": "pallava-empire",
+      "title": "The Camp Measure Bowl",
+      "pages": 6,
+      "words": 3957,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-camp-measure-bowl--pallava-rice-measure-camp.md"
+    },
+    {
+      "story_id": "pallava-chisel-forge-truth",
+      "empire_id": "pallava-empire",
+      "title": "The Chisel That Lied",
+      "pages": 6,
+      "words": 4347,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-chisel-that-lied--pallava-chisel-forge-truth.md"
+    },
+    {
+      "story_id": "pallava-copper-plate-promise",
+      "empire_id": "pallava-empire",
+      "title": "The Copper-Plate Promise",
+      "pages": 6,
+      "words": 4244,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-copper-plate-promise--pallava-copper-plate-promise.md"
+    },
+    {
+      "story_id": "pallava-parai-split-hide",
+      "empire_id": "pallava-empire",
+      "title": "The Drum That Split",
+      "pages": 6,
+      "words": 3762,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-drum-that-split--pallava-parai-split-hide.md"
+    },
+    {
+      "story_id": "pallava-granite-echo",
+      "empire_id": "pallava-empire",
+      "title": "The Granite That Would Not Listen",
+      "pages": 6,
+      "words": 3833,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-granite-that-would-not-listen--pallava-granite-echo.md"
+    },
+    {
+      "story_id": "pallava-notch-keeper-stand",
+      "empire_id": "pallava-empire",
+      "title": "The Notch That Named the Water",
+      "pages": 6,
+      "words": 4381,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-notch-that-named-the-water--pallava-notch-keeper-stand.md"
+    },
+    {
+      "story_id": "pallava-palm-leaf-relay",
+      "empire_id": "pallava-empire",
+      "title": "The Palm-Leaf Relay",
+      "pages": 6,
+      "words": 4018,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-palm-leaf-relay--pallava-palm-leaf-relay.md"
+    },
+    {
+      "story_id": "pallava-salt-pan-measure",
+      "empire_id": "pallava-empire",
+      "title": "The Salt That Would Not Dry",
+      "pages": 6,
+      "words": 4185,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-salt-that-would-not-dry--pallava-salt-pan-measure.md"
+    },
+    {
+      "story_id": "pallava-sandstone-quarry-edge",
+      "empire_id": "pallava-empire",
+      "title": "The Sandstone That Shifted",
+      "pages": 6,
+      "words": 4012,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/the-sandstone-that-shifted--pallava-sandstone-quarry-edge.md"
+    },
+    {
+      "story_id": "pallava-threads-kailasanatha",
+      "empire_id": "pallava-empire",
+      "title": "Threads for Kailasanatha",
+      "pages": 6,
+      "words": 3742,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/threads-for-kailasanatha--pallava-threads-kailasanatha.md"
+    },
+    {
+      "story_id": "pallava-when-tank-sang",
+      "empire_id": "pallava-empire",
+      "title": "When the Tank Sang",
+      "pages": 6,
+      "words": 4384,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/pallava-empire/when-the-tank-sang--pallava-when-tank-sang.md"
+    },
+    {
+      "story_id": "b3ceddf0-9e6f-4f11-bac0-ab218cece45c",
+      "empire_id": "vijayanagara-empire",
+      "title": "Night Pressing",
+      "pages": 6,
+      "words": 3910,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/night-pressing--b3ceddf0-9e6f-4f11-bac0-ab218cece45c.md"
+    },
+    {
+      "story_id": "d12eeb7e-395e-41c1-970b-fc22b6819b71",
+      "empire_id": "vijayanagara-empire",
+      "title": "One Seed Over",
+      "pages": 7,
+      "words": 4738,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/one-seed-over--d12eeb7e-395e-41c1-970b-fc22b6819b71.md"
+    },
+    {
+      "story_id": "7120a904-0559-4c3d-8338-4e452ef08e99",
+      "empire_id": "vijayanagara-empire",
+      "title": "Quiet Hands",
+      "pages": 9,
+      "words": 5988,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/quiet-hands--7120a904-0559-4c3d-8338-4e452ef08e99.md"
+    },
+    {
+      "story_id": "5a3bd8de-8863-4951-9b1e-5b83fa693d94",
+      "empire_id": "vijayanagara-empire",
+      "title": "The Doubled Stitch",
+      "pages": 8,
+      "words": 4480,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/the-doubled-stitch--5a3bd8de-8863-4951-9b1e-5b83fa693d94.md"
+    },
+    {
+      "story_id": "7c072633-2496-48c9-bb0f-6d53595965fe",
+      "empire_id": "vijayanagara-empire",
+      "title": "The Dull Note",
+      "pages": 7,
+      "words": 4099,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/the-dull-note--7c072633-2496-48c9-bb0f-6d53595965fe.md"
+    },
+    {
+      "story_id": "012b5c00-ba4f-473a-85f3-e0a61264b391",
+      "empire_id": "vijayanagara-empire",
+      "title": "The Vat That Slept",
+      "pages": 8,
+      "words": 4346,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/the-vat-that-slept--012b5c00-ba4f-473a-85f3-e0a61264b391.md"
+    },
+    {
+      "story_id": "446c9dd8-9311-40cf-a63e-f29b687fba95",
+      "empire_id": "vijayanagara-empire",
+      "title": "Twenty-Two Heaps",
+      "pages": 7,
+      "words": 4456,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/twenty-two-heaps--446c9dd8-9311-40cf-a63e-f29b687fba95.md"
+    },
+    {
+      "story_id": "4d479856-130f-4a72-ae23-c94448e2653b",
+      "empire_id": "vijayanagara-empire",
+      "title": "Two Pipes at Dawn",
+      "pages": 9,
+      "words": 5189,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/two-pipes-at-dawn--4d479856-130f-4a72-ae23-c94448e2653b.md"
+    },
+    {
+      "story_id": "52a3be0f-5c53-44d3-8a2d-50ca6a7acadd",
+      "empire_id": "vijayanagara-empire",
+      "title": "Under the New Burn",
+      "pages": 8,
+      "words": 5332,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/under-the-new-burn--52a3be0f-5c53-44d3-8a2d-50ca6a7acadd.md"
+    },
+    {
+      "story_id": "74dedb6c-fa46-4fdd-bdea-b09ec4421236",
+      "empire_id": "vijayanagara-empire",
+      "title": "Water by Turns",
+      "pages": 7,
+      "words": 4639,
+      "file": "/Users/gowthamram/PycharmProjects/story/data/agent_stories/_compare_vijaya_pallava/vijayanagara-empire/water-by-turns--74dedb6c-fa46-4fdd-bdea-b09ec4421236.md"
+    }
+  ]
+}
